@@ -221,8 +221,8 @@ function PublicPanels({ isLoggedIn }: { isLoggedIn: boolean }) {
           Why the trade works with us
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
-          25 years sourcing and consolidating quality aquatic livestock for the
-          UK wholesale trade.
+          Over 25 years sourcing and consolidating quality aquatic livestock
+          for the UK wholesale trade.
         </p>
       </div>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
