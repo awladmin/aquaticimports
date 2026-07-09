@@ -1,7 +1,7 @@
 "use client";
 
 import { useFormStatus } from "react-dom";
-import { Loader2, LogOut, Trash2, UserPlus } from "lucide-react";
+import { Loader2, LogOut, UserPlus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function CreateUserSubmit() {
@@ -49,22 +49,3 @@ export function RevokeSessionsSubmit() {
   );
 }
 
-export function DeleteUserSubmit() {
-  const { pending } = useFormStatus();
-  return (
-    <Button
-      type="submit"
-      size="sm"
-      variant="ghost"
-      disabled={pending}
-      aria-busy={pending}
-      className="text-destructive"
-    >
-      {pending ? (
-        <Loader2 className="h-4 w-4 animate-spin" aria-label="Deleting" />
-      ) : (
-        <Trash2 className="h-4 w-4" />
-      )}
-    </Button>
-  );
-}

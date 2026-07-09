@@ -5,13 +5,13 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { X } from "lucide-react";
-import { createUser, deleteUser, revokeUserSessions } from "./actions";
+import { createUser, revokeUserSessions } from "./actions";
 import {
   CreateUserSubmit,
-  DeleteUserSubmit,
   RevokeSessionsSubmit,
 } from "./submit-buttons";
 import { EditableName } from "./editable-name";
+import { DeleteUserButton } from "./delete-user-button";
 
 type SearchParams = Promise<{
   action?: "created" | "revoked";
@@ -141,10 +141,7 @@ export default async function AdminUsersPage({
                             <input type="hidden" name="email" value={u.email} />
                             <RevokeSessionsSubmit />
                           </form>
-                          <form action={deleteUser}>
-                            <input type="hidden" name="userId" value={u.id} />
-                            <DeleteUserSubmit />
-                          </form>
+                          <DeleteUserButton userId={u.id} email={u.email} />
                         </>
                       )}
                     </div>

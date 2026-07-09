@@ -48,16 +48,16 @@ describe("<StocklistFileList />", () => {
     vi.restoreAllMocks();
   });
 
-  it("defaults to 'This week' tab and shows only files within 7 days", () => {
+  it("defaults to 'All' tab and shows every file", () => {
     render(<StocklistFileList files={FILES} />);
     expect(screen.getByText("Cebu 11.06.26 MH.xlsx")).toBeInTheDocument();
     expect(
       screen.getByText("Indonesia freshwater 11.06.26 MH.xlsx"),
     ).toBeInTheDocument();
-    expect(screen.queryByText("Vietnam 04.06.26 MH.xlsx")).not.toBeInTheDocument();
+    expect(screen.getByText("Vietnam 04.06.26 MH.xlsx")).toBeInTheDocument();
     expect(
-      screen.queryByText("Sri Lanka 20.05.26 MH.xlsx"),
-    ).not.toBeInTheDocument();
+      screen.getByText("Sri Lanka 20.05.26 MH.xlsx"),
+    ).toBeInTheDocument();
   });
 
   it("shows last-week files only on the 'Last week' tab", async () => {

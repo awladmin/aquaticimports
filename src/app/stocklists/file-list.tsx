@@ -37,7 +37,7 @@ const SORT_LABELS: Record<SortMode, string> = {
 const TABS: Tab[] = ["this-week", "last-week", "older", "all"];
 
 export function StocklistFileList({ files }: { files: StocklistFile[] }) {
-  const [tab, setTab] = useState<Tab>("this-week");
+  const [tab, setTab] = useState<Tab>("all");
   const [query, setQuery] = useState("");
   const [sortMode, setSortMode] = useState<SortMode>("custom");
 
