@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin/", "/stocklists", "/login", "/api/"],
       },
     ],
-    sitemap: "https://aquaticimports.com/sitemap.xml",
-    host: "https://aquaticimports.com",
+    sitemap: "https://www.aquaticimports.com/sitemap.xml",
+    host: "https://www.aquaticimports.com",
   };
 }
