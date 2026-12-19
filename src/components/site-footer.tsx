@@ -146,7 +146,16 @@ export function SiteFooter() {
       <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-white/70 sm:flex-row sm:px-6 lg:px-8">
           <p>
-            {`© ${new Date().getFullYear()} Independent Aquatic Imports Ltd. Company Reg. 381 4274. All prices E&OE.`}
+            {`© ${new Date().getFullYear()} Independent Aquatic Imports Ltd. Company Reg. 381 4274. All prices E&OE.`}{" "}
+            Website by{" "}
+            <a
+              href="https://www.alltrouser.digital"
+              target="_blank"
+              rel="noopener"
+              className="underline-offset-2 hover:text-white hover:underline"
+            >
+              All Trouser Digital
+            </a>
           </p>
           <p>
             Prices subject to our standard terms &amp; conditions. A copy can
